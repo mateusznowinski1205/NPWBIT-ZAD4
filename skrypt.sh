@@ -16,4 +16,8 @@ elif [ "$1" == "--help" ] || [ "$1" == "-h" ]; then
     echo "  --date, -d    : Wyswietla dzisiejsza date"
     echo "  --logs, -l [n]: Tworzy n plikow log (domyslnie 100)"
     echo "  --help, -h    : Wyswietla ten komunikat pomocy"
+elif [ "$1" == "--init" ]; then
+    git clone https://github.com/mateusznowinski1205/Git-zadanie.git
+    export PATH=$PATH:$(pwd)
+    echo "Repozytorium sklonowane, a sciezka dodana do zmiennej PATH."
 fi
